@@ -45,6 +45,8 @@ button.strike {
 }
 
 button#restart {
-	padding: 6px 12px;
+	width: 100px;
+	padding-top: 6px;
+	padding-bottom: 6px;
 	font-size: 16px;
 }
