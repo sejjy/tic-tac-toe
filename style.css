@@ -1,0 +1,42 @@
+* {
+	font-family: "Noto Serif", serif;
+}
+
+body {
+	height: 100vh;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	gap: 20px;
+}
+
+h1 {
+	font-size: 32px;
+	font-weight: 600;
+}
+
+p {
+	font-size: 20px;
+}
+
+div {
+	display: grid;
+	grid-template-columns: repeat(3, auto);
+}
+
+button.square {
+	width: 100px;
+	height: 100px;
+	margin: -1px;
+	border-radius: 0;
+	font-size: 32px;
+	cursor: pointer;
+}
+
+button#restart {
+	padding: 4px 8px;
+	border-radius: 0;
+	font-size: 16px;
+	cursor: pointer;
+}
